@@ -1,0 +1,16 @@
+# Go
+bin/
+*.exe
+
+# Frontend build output (tracked as dist/.gitkeep)
+web/dist/*
+!web/dist/.gitkeep
+web/node_modules/
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
